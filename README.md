@@ -1,7 +1,7 @@
 # cyber_range
 This repo is for recording and documenting my process of simulating a cyber range of 4 VMs(2 targets, 1 attacker, 1 defender/monitor).
 
-My incident report is in this google docs link: [https://docs.google.com/document/d/11zqablkXLJ31hPv3jlnzW7BKXyux5P6-SkmAGkRYXf8/edit?usp=sharing](url) 
+My incident report is in this google docs link: https://docs.google.com/document/d/11zqablkXLJ31hPv3jlnzW7BKXyux5P6-SkmAGkRYXf8/edit?usp=sharing
 I will be attaching the incident report file in this repo as well.
 
 I spun up 4 VMs via UTM. The attacker uses Kali LInux, the defender runs Splunk, Suricata(open-source IDS), and Wireshark for packet capture via Ubuntu, one target is a DVWA, and the other target is a vulnerable Linux Server(MetaSploitable 2. I would say this took up almost half the time of the whole duration of this project.
